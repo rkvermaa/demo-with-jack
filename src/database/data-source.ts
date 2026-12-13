@@ -22,6 +22,6 @@ export const AppDataSource = new DataSource({
   database: process.env['DB_NAME'] ?? 'ttt',
   synchronize: false,
   logging: false,
-  entities: ['src/entities/**/*.ts'],
+  entities: ['src/entities/**/*.ts', 'src/audit/**/*.entity.ts'],
   migrations: ['src/database/migrations/*.ts'],
 });

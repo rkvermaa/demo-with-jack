@@ -6,6 +6,7 @@ import { RolesGuard } from './auth/roles.guard';
 import { FixturesModule } from './fixtures/fixtures.module';
 import { DatabaseModule } from './database/database.module';
 import { RegisterModule } from './register/register.module';
+import { AuditModule } from './audit/audit.module';
 
 /**
  * AppModule — root module.
@@ -22,7 +23,7 @@ import { RegisterModule } from './register/register.module';
  * e2e tests) without any caller needing to call useGlobalPipes().
  */
 @Module({
-  imports: [DatabaseModule, AuthModule, FixturesModule, RegisterModule],
+  imports: [DatabaseModule, AuthModule, FixturesModule, RegisterModule, AuditModule],
   providers: [
     {
       provide: APP_PIPE,
